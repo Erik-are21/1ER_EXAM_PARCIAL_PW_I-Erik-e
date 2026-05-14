@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Avance Ecologico</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Encabezado principal de la página -->
+  <header>
+    <div class="logo">
+      <span>Avance Ecologico</span>
+    </div>
+    <!-- Menú de navegación principal -->
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#acciones">Acciones</a>
+      <a href="#noticias">Noticias</a>
+      <a href="#datos">Datos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Sección de bienvenida -->
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <h1>El planeta nos necesita hoy </h1>
+        <p>
+          Cada pequeña acción suma. Únete a nuestra campaña ambiental y
+          descubre cómo puedes marcar la diferencia desde tu hogar.
+        </p>
+        <a href="#acciones" class="btn-principal">¡Quiero actuar!</a>
+      </div>
+      <figure class="hero-figura">
+        <img
+          src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=500&q=80"
+          alt="Manos sosteniendo una planta verde"
+        />
+        <figcaption>Cada semilla plantada es un futuro posible </figcaption>
+      </figure>
+    </section>
+
+    <!-- Carrusel de imágenes deslizables -->
+    <section id="galeria" class="galeria-section">
+      <h2>Inspiración ambiental</h2>
+      <div class="carrusel-contenedor">
+        <button class="btn-carrusel btn-anterior" onclick="deslizarCarrusel(-1)">❮</button>
+        <div class="carrusel">
+          <div class="slide fade">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Naturaleza verde">
+            <p class="slide-caption">Proteger los bosques</p>
+          </div>
+          <div class="slide fade">
+            <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=600&q=80" alt="Energía solar">
+            <p class="slide-caption">Energía renovable</p>
+          </div>
+          <div class="slide fade">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Biodiversidad">
+            <p class="slide-caption">Biodiversidad</p>
+          </div>
+        </div>
+        <button class="btn-carrusel btn-siguiente" onclick="deslizarCarrusel(1)">❯</button>
+      </div>
+      <div class="slide-indicadores">
+        <span class="indicador" onclick="mostrarSlide(1)"></span>
+        <span class="indicador" onclick="mostrarSlide(2)"></span>
+        <span class="indicador" onclick="mostrarSlide(3)"></span>
+        <span class="indicador" onclick="mostrarSlide(4)"></span>
+      </div>
+    </section>
+
+    <!-- Sección de acciones ecológicas -->
+    <section id="acciones">
+      <h2> Acciones que puedes tomar</h2>
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <span class="icono"></span>
+          <h3>Recicla correctamente</h3>
+          <p>
+            Separa tus residuos en orgánicos, plásticos, vidrio y papel.
+            El reciclaje reduce hasta un 70% de la basura en vertederos.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="icono"></span>
+          <h3>Movilidad sostenible</h3>
+          <p>
+            Usa bicicleta, camina o usa transporte público.
+            Los autos generan el 29% de las emisiones de CO₂ en ciudades.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="icono"></span>
+          <h3>Ahorra agua</h3>
+          <p>
+            Cierra el grifo mientras te cepillas. Una ducha de 5 min gasta
+            50 litros menos que una de 10 minutos.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sección de noticias  -->
+    <section id="noticias">
+      <h2>Últimas noticias verdes</h2>
+      <div class="noticias-grid">
+
+        <article class="noticia">
+          <h3> Los océanos recuperan espacios</h3>
+          <time datetime="2025-04-10">10 de abril, 2025</time>
+          <p>
+            Gracias a zonas de veda marina, varias especies de tortugas y
+            delfines han regresado a costas donde no se les veía en décadas.
+          </p>
+        </article>
+
+        <article class="noticia">
+          <h3> Reforestación en Perú avanza</h3>
+          <time datetime="2025-03-22">22 de marzo, 2025</time>
+          <p>
+            Más de 2 millones de árboles fueron plantados en la sierra
+            peruana durante el Día Mundial del Árbol gracias a voluntarios.
+          </p>
+        </article>
+
+        <article class="noticia">
+          <h3> Energía solar bate récord</h3>
+          <time datetime="2025-02-14">14 de febrero, 2025</time>
+          <p>
+            La energía solar cubrió el 40% de la demanda eléctrica en varios
+            países europeos durante el verano, marcando un hito histórico.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sección de datos-->
+    <section id="datos">
+      <h2>El mundo en cifras</h2>
+      <div class="stats">
+        <div class="stat-card">
+          <span class="stat-num">8M</span>
+          <span class="stat-label">toneladas de plástico al océano por año</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">1.5°C</span>
+          <span class="stat-label">límite de calentamiento global del Acuerdo de París</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">15B</span>
+          <span class="stat-label">árboles talados cada año en el mundo</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">70%</span>
+          <span class="stat-label">del agua dulce usada en agricultura</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Información complementaria / lateral -->
+  <aside>
+    <h3> Fechas clave</h3>
+    <ul>
+      <li><time datetime="2025-04-22">22 Abr</time> — Día de la Tierra</li>
+      <li><time datetime="2025-06-05">5 Jun</time> — Día del Medio Ambiente</li>
+      <li><time datetime="2025-06-08">8 Jun</time> — Día de los Océanos</li>
+      <li><time datetime="2025-03-22">22 Mar</time> — Día del Agua</li>
+    </ul>
+    <h3> Sabías que</h3>
+    <p>Una bolsa de tela reemplaza hasta 700 bolsas plásticas a lo largo de su vida útil.</p>
+  </aside>
+
+  <!-- Pie de página -->
+  <footer id="contacto">
+    <div class="footer-contenido">
+      <div class="footer-marca">
+        <span class="logo-footer"> EcoVerde</span>
+        <p>Campaña ambiental estudiantil comprometida con el planeta.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contáctanos</h4>
+        <p>202312966b@utea.edu.pe</p>
+        <p>Cusco, Perú</p>
+        <p>@ErikC1</p>
+      </div>
+    </div>
+    <p class="footer-copy">© <time datetime="2025">2025</time> EcoVerde — Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    let slideActual = 1;
+
+    function deslizarCarrusel(n) {
+      mostrarSlide(slideActual += n);
+    }
+
+    function mostrarSlide(n) {
+      let slides = document.getElementsByClassName("slide");
+      let indicadores = document.getElementsByClassName("indicador");
+      
+      if (n > slides.length) {
+        slideActual = 1;
+      }
+      if (n < 1) {
+        slideActual = slides.length;
+      }
+      
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove("show");
+      }
+      for (let i = 0; i < indicadores.length; i++) {
+        indicadores[i].classList.remove("activo");
+      }
+      
+      slides[slideActual - 1].classList.add("show");
+      indicadores[slideActual - 1].classList.add("activo");
+    }
+
+    // Mostrar el primer slide al cargar
+    mostrarSlide(slideActual);
+  </script>
+
+</body>
+</html>
